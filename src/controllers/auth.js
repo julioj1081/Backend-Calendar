@@ -84,5 +84,5 @@ export const RevalidarToken = async (req, res) => {
     const _id = req._id;
     const name = req.name;
     const token = await generarToken(_id, name);
-    return res.json({ok: true, msg: 'Revalidacion token', token: token});
+    return res.json({ok: true, msg: 'Revalidacion token', token: token, _id, name});
 }
